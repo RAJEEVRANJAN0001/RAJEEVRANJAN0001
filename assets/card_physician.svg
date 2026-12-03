@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 185" width="100%" height="185">
+  <defs>
+    <radialGradient id="glowPhysician" cx="90%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="480" height="185" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
+  <rect width="480" height="185" rx="14" fill="url(#glowPhysician)" />
+
+  <!-- Top Row -->
+  <rect x="22" y="20" width="122" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="83" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6ee7b7" text-anchor="middle">CLINICAL NLP</text>
+
+  <circle cx="448" cy="31" r="4" fill="#10b981" />
+  <text x="436" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="end">HEALTHCARE</text>
+
+  <!-- Title -->
+  <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="17" font-weight="700" fill="#fafafa">
+    Physician Notetaker AI
+  </text>
+
+  <!-- Description -->
+  <text x="22" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#a1a1aa">
+    Production-grade medical transcription, NLP summarization
+  </text>
+  <text x="22" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#a1a1aa">
+    &amp; sentiment pipeline converting consults into clinical reports.
+  </text>
+
+  <!-- Tech Stack Chips -->
+  <g transform="translate(22, 138)">
+    <rect x="0" y="0" width="64" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="32" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">Python</text>
+
+    <rect x="72" y="0" width="54" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="99" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">NLP</text>
+
+    <rect x="134" y="0" width="96" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="182" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">Transformers</text>
+
+    <text x="436" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#34d399" text-anchor="end">View Repo ↗</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="100%" height="120">
+  <defs>
+    <linearGradient id="pipeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="120" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
+
+  <!-- Title -->
+  <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#71717a" letter-spacing="0.8">SYSTEM ARCHITECTURE FLOW</text>
+
+  <!-- Connecting Line -->
+  <line x1="120" y1="68" x2="880" y2="68" stroke="url(#pipeLine)" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6" />
+
+  <!-- Stage 1 -->
+  <g transform="translate(24, 44)">
+    <rect x="0" y="0" width="215" height="54" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a5b4fc">01 · INTELLIGENCE</text>
+    <text x="14" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">LangGraph · Groq · PyTorch</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(269, 44)">
+    <rect x="0" y="0" width="215" height="54" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#67e8f9">02 · BACKEND API</text>
+    <text x="14" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">FastAPI · Node · PostgreSQL</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(514, 44)">
+    <rect x="0" y="0" width="215" height="54" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#fcd34d">03 · INTERFACE</text>
+    <text x="14" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Next.js 14 · React · Tailwind</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(759, 44)">
+    <rect x="0" y="0" width="217" height="54" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6ee7b7">04 · PRODUCTION</text>
+    <text x="14" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Vercel · Docker · Google Cloud</text>
+  </g>
+</svg>

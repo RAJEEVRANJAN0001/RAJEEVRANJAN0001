@@ -1,259 +1,166 @@
 <p align="center">
-  <!-- Cyber-Hacker & AI/ML Local Wave Header -->
-  <img src="assets/header.svg" width="100%"/>
+  <img src="assets/header.svg" width="100%" alt="Rajeev Ranjan Pratap Singh — AI / ML Engineer & Full-Stack Architect" />
 </p>
 
 <p align="center">
-  <!-- Glowing Cyber Badges (Light/Dark Mode optimized) -->
-  <a href="mailto:rajeevranjanpratapsinghj94@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-FF007F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0b10" alt="Gmail"/>
+  <a href="https://portfolio-2-murex-kappa.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat-square&logo=vercel&logoColor=white&labelColor=18181b" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/rajeev-ranjan-pratap-singh/">
-    <img src="https://img.shields.io/badge/LinkedIn-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0a0b10&labelColor=0a0b10" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0ea5e9?style=flat-square&logo=linkedin&logoColor=white&labelColor=18181b" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/RAJEEVRANJAN0001">
-    <img src="https://img.shields.io/badge/GitHub-39FF14?style=for-the-badge&logo=github&logoColor=0a0b10&labelColor=0a0b10" alt="GitHub"/>
+  <a href="mailto:rajeevranjanpratapsinghj94@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-10b981?style=flat-square&logo=gmail&logoColor=white&labelColor=18181b" alt="Email" />
   </a>
+  <a href="https://github.com/RAJEEVRANJAN0001?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-30-a1a1aa?style=flat-square&logo=github&logoColor=white&labelColor=18181b" alt="Repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=RAJEEVRANJAN0001&label=Views&color=6366f1&style=flat-square" alt="Profile Views" />
 </p>
 
-<p align="center">
-  <!-- Dynamic Typing SVG CLI Hacking Animation (GFM CAMO PROXY COMPLIANT) -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=750&height=50&lines=%3E%3E+INITIALIZING+COGNITIVE+PROTOCOLS...;%3E%3E+TRAINING+CONVOLUTIONAL+NEURAL+NETS...;%3E%3E+SYNCHRONIZING+FULL--STACK+INTERFACES...;%3E%3E+DEPLOYING+PRODUCTION+MLOPS+PIPELINES...;%3E%3E+BOOTING+CYBERNETIC+DEVELOPER+CORE..." alt="Typing SVG" />
-  </a>
-</p>
+<!-- BENTO ROW 1: ABOUT & NOW -->
+<table width="100%">
+  <tr>
+    <td width="56%" align="center" valign="top">
+      <img src="assets/bento_about.svg" width="100%" alt="About Rajeev" />
+    </td>
+    <td width="44%" align="center" valign="top">
+      <img src="assets/bento_now.svg" width="100%" alt="Currently Building" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
+<!-- SECTION 01: FEATURED WORK -->
 <p align="center">
-  <!-- Glowing Section Header 1: Terminal Core (Local SVG) -->
-  <img src="assets/sub_terminal.svg" width="100%"/>
-</p>
-
-```yaml
-▶ HOST_INITIALIZATION: COMPLETED // NEURAL_CORE_v2.0.8_ACTIVE
-─────────────────────────────────────────────────────────────────────────────
-ENGINEER:      "Rajeev Ranjan Pratap Singh"
-COGNITIVE:     "Deep Learning (CNNs, LLMs) | Computer Vision (OpenCV, YOLO)"
-HYPERTEXT:     "Full-Stack Web (React, NodeJS, Express, Javascript, CSS3, SQL)"
-TELEMETRY:     "MLOps Pipeline Integrations | Real-Time Diagnostic Deployments"
-STATUS:        "ACTIVE & INNOVATING // Ready for corporate sync operations"
-```
-
----
-
-<p align="center">
-  <!-- Glowing Section Header 2: About Bios (Local SVG) -->
-  <img src="assets/sub_profile.svg" width="100%"/>
-</p>
-
-<img align="right" alt="Futuristic Terminal Grid" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" style="border-radius: 8px;">
-
-```python
-class NeuralCore:
-    def __init__(self):
-        self.identity = "Rajeev Ranjan Pratap Singh"
-        self.role = "Machine Learning & Full Stack Engineer"
-        self.credo = "Synthesizing autonomous neural models with sleek visual frontends."
-        
-    def query_subsystems(self):
-        return {
-            "ml_pipelines": ["Computer Vision", "Real-Time Classification", "SpeechNLP"],
-            "web_interfaces": ["ReactJS SPAs", "NodeJS / Express APIs", "SQL Databases"],
-            "creativity_index": "100% Optimized // Building AI that solves human problems."
-        }
-
-core = NeuralCore()
-print(core.query_subsystems()["creativity_index"])
-```
-
-*   [+] **Global Sector:** Actively architecting highly interactive web apps and AI modules.
-*   [+] **Computational Credo:** Bridging advanced computational logic with human-centric interfaces.
-*   [+] **Current Research:** Custom MLOps pipeline optimizations and fine-tuning Transformer networks.
-
----
-
-<p align="center">
-  <!-- Glowing Section Header 3: Projects (Local SVG) -->
-  <img src="assets/sub_projects.svg" width="100%"/>
+  <img src="assets/sec_projects.svg" width="100%" alt="01 / Featured Work" />
 </p>
 
 <table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/RAJEEVRANJAN0001/Emotion-recognition">
-    <img src="assets/card_emotion.svg" width="100%" alt="Emotion Recognition Core"/>
-  </a>
-</td>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/RAJEEVRANJAN0001/brainTumor">
-    <img src="assets/card_tumor.svg" width="100%" alt="Brain Tumor Classifier"/>
-  </a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/RAJEEVRANJAN0001/Diabetic-Retinopathy-Classification">
-    <img src="assets/card_retinopathy.svg" width="100%" alt="Diabetic Retinopathy Core"/>
-  </a>
-</td>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/RAJEEVRANJAN0001/VIRTUAL-VOICE-ASSISTANT">
-    <img src="assets/card_voice.svg" width="100%" alt="Virtual Voice Assistant"/>
-  </a>
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/RAJEEVRANJAN0001/AI-Powered-Intelligent-Code-Generation-System">
+        <img src="assets/card_codegen.svg" width="100%" alt="Intelligent Code Generation System" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/RAJEEVRANJAN0001/Physician-Notetaker1">
+        <img src="assets/card_physician.svg" width="100%" alt="Physician Notetaker AI" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/RAJEEVRANJAN0001/Product-Hunt">
+        <img src="assets/card_producthunt.svg" width="100%" alt="Product Hunt — AI Tools Discovery" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/RAJEEVRANJAN0001/AI--Tools">
+        <img src="assets/card_aitools.svg" width="100%" alt="AI Tools & Dev Utilities Hub" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://preparation-platform-1.vercel.app">
+        <img src="assets/card_prep.svg" width="100%" alt="Preparation Platform" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/RAJEEVRANJAN0001/Emotion-recognition">
+        <img src="assets/card_vision.svg" width="100%" alt="Medical & Vision Diagnostics Suite" />
+      </a>
+    </td>
+  </tr>
 </table>
 
----
-
 <p align="center">
-  <!-- Glowing Section Header 4: Live Telemetry Stats (Local SVG) -->
-  <img src="assets/sub_stats.svg" width="100%"/>
+  <sub>
+    <strong>Also on GitHub:</strong>
+    <a href="https://github.com/RAJEEVRANJAN0001/clara-automation-pipeline">Clara Automation</a> ·
+    <a href="https://github.com/RAJEEVRANJAN0001/brainTumor">Brain Tumor MRI</a> ·
+    <a href="https://github.com/RAJEEVRANJAN0001/Diabetic-Retinopathy-Classification">Diabetic Retinopathy</a> ·
+    <a href="https://github.com/RAJEEVRANJAN0001/Weather-Intelligence-System-tech-2">Weather Intelligence</a>
+  </sub>
+</p>
+
+<br/>
+
+<!-- SECTION 02: TECH STACK -->
+<p align="center">
+  <img src="assets/sec_stack.svg" width="100%" alt="02 / Tech Stack" />
 </p>
 
 <p align="center">
-  <!-- Custom dynamic glowing cards with neon colors -->
-  <a href="https://github.com/RAJEEVRANJAN0001">
-    <img src="https://github-readme-stats.vercel.app/api?username=RAJEEVRANJAN0001&show_icons=true&theme=radical&bg_color=0d1117&title_color=39FF14&icon_color=00F0FF&text_color=c9d1d9&hide_border=false" height="195px" />
+  <img src="assets/bento_architecture.svg" width="100%" alt="System Architecture Flow" />
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,express,tailwind,pytorch,tensorflow,opencv,postgres,docker,gcp,git,vscode&theme=dark&perline=9" alt="Tech Stack" />
   </a>
-  <a href="https://github.com/RAJEEVRANJAN0001">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJEEVRANJAN0001&layout=compact&theme=radical&bg_color=0d1117&title_color=00F0FF&icon_color=39FF14&text_color=c9d1d9&hide_border=false" height="195px" />
-  </a>
 </p>
 
----
+<br/>
 
+<!-- SECTION 03: TELEMETRY -->
 <p align="center">
-  <!-- Glowing Section Header 5: Skills Stack (Local SVG) -->
-  <img src="assets/sub_skills.svg" width="100%"/>
-</p>
-
-<div align="center">
-
-### Cognitive & Machine Learning Layers
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-00FF66?style=for-the-badge&logo=tensorflow&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/PyTorch-00F0FF?style=for-the-badge&logo=pytorch&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/Keras-ffffff?style=for-the-badge&logo=keras&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/scikit--learn-00FF66?style=for-the-badge&logo=scikit-learn&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/OpenCV-00F0FF?style=for-the-badge&logo=opencv&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/YOLO-ffffff?style=for-the-badge&logo=yolo&logoColor=0d1117&labelColor=231F20" />
-</p>
-
-### Hypertext Core & Web Ecosystem (Full Stack)
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white&labelColor=0d1117" />
-</p>
-
-### System Control & Operations (DevOps)
-<p>
-  <img src="https://img.shields.io/badge/Docker-00F0FF?style=for-the-badge&logo=docker&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/Git-00FF66?style=for-the-badge&logo=git&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/Streamlit-ffffff?style=for-the-badge&logo=streamlit&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/Google_Cloud-00F0FF?style=for-the-badge&logo=google-cloud&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/Jupyter-00FF66?style=for-the-badge&logo=jupyter&logoColor=0d1117&labelColor=231F20" />
-  <img src="https://img.shields.io/badge/VS_Code-ffffff?style=for-the-badge&logo=visual-studio-code&logoColor=0d1117&labelColor=231F20" />
-</p>
-
-</div>
-
----
-
-<p align="center">
-  <!-- Glowing Section Header 6: Snake Game (Local SVG) -->
-  <img src="assets/sub_snake.svg" width="100%"/>
-</p>
-
-<p align="center">
-  <!-- Contribution Snake Grid SVG -->
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
-</p>
-
-<p align="center">
-  <b><i>Watch the digital snake traverse my commit coordinates live on the grid!</i></b>
-</p>
-
----
-
-<p align="center">
-  <!-- Glowing Section Header 7: Goals (Local SVG) -->
-  <img src="assets/sub_goals.svg" width="100%"/>
-</p>
-
-```javascript
-const currentGoals = {
-    analyzing:  ["Large Language Models", "MLOps Automation Pipelines", "Edge Computing AI"],
-    building:   ["Intelligent Clinical AI Interfaces", "Futuristic React Full-Stack Platforms"],
-    exploring:  ["Reinforcement Learning Agents", "Federated Decentralized Architectures"],
-    synergy:    "Ready to sync on advanced Machine Learning & Secure Full-Stack software deployments"
-};
-```
-
----
-
-<p align="center">
-  <!-- Glowing Section Header 8: Connect (Local SVG) -->
-  <img src="assets/sub_connect.svg" width="100%"/>
+  <img src="assets/sec_stats.svg" width="100%" alt="03 / Telemetry" />
 </p>
 
 <table width="100%">
-<tr>
-<td align="center" width="33%">
-
-Email Terminal
-
-<br/>
-
-[<img src="https://img.shields.io/badge/Transmit-Email-00FF66?style=for-the-badge&logo=gmail&logoColor=0d1117" />](mailto:rajeevranjanpratapsinghj94@gmail.com)
-
-</td>
-<td align="center" width="33%">
-
-LinkedIn Node
-
-<br/>
-
-[<img src="https://img.shields.io/badge/Sync-LinkedIn-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0d1117" />](https://www.linkedin.com/in/rajeev-ranjan-pratap-singh/)
-
-</td>
-<td align="center" width="33%">
-
-GitHub Source
-
-<br/>
-
-[<img src="https://img.shields.io/badge/Explore-GitHub-ffffff?style=for-the-badge&logo=github&logoColor=0d1117" />](https://github.com/RAJEEVRANJAN0001)
-
-</td>
-</tr>
+  <tr>
+    <td width="54%" align="center" valign="middle">
+      <a href="https://github.com/RAJEEVRANJAN0001">
+        <img src="assets/stats_overview.svg" width="100%" alt="GitHub Metrics" />
+      </a>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <a href="https://github.com/RAJEEVRANJAN0001?tab=repositories">
+        <img src="assets/stats_langs.svg" width="100%" alt="Top Languages" />
+      </a>
+    </td>
+  </tr>
 </table>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
 
----
+<br/>
 
-<div align="center">
+<!-- SECTION 04: CONNECT -->
+<p align="center">
+  <img src="assets/sec_connect.svg" width="100%" alt="04 / Connect" />
+</p>
 
-### "Innovation distinguishes between a leader and a follower." – Steve Jobs
+<table width="100%">
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://portfolio-2-murex-kappa.vercel.app">
+        <img src="assets/link_portfolio.svg" width="100%" alt="Portfolio" />
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://www.linkedin.com/in/rajeev-ranjan-pratap-singh/">
+        <img src="assets/link_linkedin.svg" width="100%" alt="LinkedIn" />
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="mailto:rajeevranjanpratapsinghj94@gmail.com">
+        <img src="assets/link_email.svg" width="100%" alt="Email" />
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://github.com/RAJEEVRANJAN0001">
+        <img src="assets/link_github.svg" width="100%" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <!-- Waving Cyberpunk Footer (Local SVG) -->
-  <img src="assets/footer.svg" width="100%"/>
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
 </p>
-
-<p>
-  <img src="https://img.shields.io/badge/Synthesized%20With-Code-red?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Ecosystem-Full_Stack_&_AI-blue?style=for-the-badge&labelColor=0d1117" />
-</p>
-
-**Star the repositories if these diagnostic modules assist your workflows!**
-
-</div>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 185" width="100%" height="185">
+  <defs>
+    <radialGradient id="glowStats" cx="15%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="520" height="185" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
+  <rect width="520" height="185" rx="14" fill="url(#glowStats)" />
+
+  <!-- Header -->
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#a5b4fc" letter-spacing="0.8">GITHUB METRICS</text>
+  <text x="496" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#71717a" text-anchor="end">@RAJEEVRANJAN0001</text>
+
+  <!-- 2x2 Metric Tiles -->
+  <g transform="translate(24, 52)">
+    <!-- Tile 1: Public Repos -->
+    <rect x="0" y="0" width="228" height="52" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="16" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">PUBLIC REPOS</text>
+    <text x="16" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700" fill="#fafafa">30</text>
+    <text x="212" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6366f1" text-anchor="end">ACTIVE</text>
+
+    <!-- Tile 2: Total Stars -->
+    <rect x="244" y="0" width="228" height="52" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="260" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">TOTAL STARS</text>
+    <text x="260" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700" fill="#fafafa">14</text>
+    <text x="456" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#f59e0b" text-anchor="end">★ EARNED</text>
+
+    <!-- Tile 3: Followers -->
+    <rect x="0" y="62" width="228" height="52" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="16" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">FOLLOWERS</text>
+    <text x="16" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700" fill="#fafafa">13</text>
+    <text x="212" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#06b6d4" text-anchor="end">COMMUNITY</text>
+
+    <!-- Tile 4: Live Deployments -->
+    <rect x="244" y="62" width="228" height="52" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="260" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">LIVE APPS</text>
+    <text x="260" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700" fill="#fafafa">5+</text>
+    <text x="456" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#10b981" text-anchor="end">VERCEL</text>
+  </g>
+</svg>

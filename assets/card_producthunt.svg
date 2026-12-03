@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 185" width="100%" height="185">
+  <defs>
+    <radialGradient id="glowPH" cx="90%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="480" height="185" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
+  <rect width="480" height="185" rx="14" fill="url(#glowPH)" />
+
+  <!-- Top Row -->
+  <rect x="22" y="20" width="128" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="86" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#67e8f9" text-anchor="middle">FULL-STACK AI</text>
+
+  <circle cx="448" cy="31" r="4" fill="#06b6d4" />
+  <text x="436" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="end">LIVE ON VERCEL</text>
+
+  <!-- Title -->
+  <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="17" font-weight="700" fill="#fafafa">
+    Product Hunt — AI Tools Discovery
+  </text>
+
+  <!-- Description -->
+  <text x="22" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#a1a1aa">
+    FastAPI backend that scrapes &amp; enriches AI tools via
+  </text>
+  <text x="22" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#a1a1aa">
+    Gemini API, paired with a dynamic React &amp; Vite frontend.
+  </text>
+
+  <!-- Tech Stack Chips -->
+  <g transform="translate(22, 138)">
+    <rect x="0" y="0" width="68" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="34" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">FastAPI</text>
+
+    <rect x="76" y="0" width="84" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="118" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">Gemini API</text>
+
+    <rect x="168" y="0" width="58" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="197" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8" text-anchor="middle">React</text>
+
+    <text x="436" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="end">View Repo ↗</text>
+  </g>
+</svg>
